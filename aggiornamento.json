@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "notes": "puoi bloccare le licenze",
+  "version": "1.0.8",
+  "notes": "piccole correzioni",
   "contact": "",
   "url": "https://raw.githubusercontent.com/sonnydjr/karateca/main/KaraTeca-Setup.exe",
-  "blake3": "02cd901d52aa906ab6c39c511b2f6907fa822e1d121d3dbbfbb45d0c6f0518da",
-  "sig": "45536752416d0aec2eb17b4b79c7d2dd0f4f55c1d3416dcf7cda476148f1d16baaf412120da41d4622fbb3ffe964e2472981bed85725ebe3ee9562652b5e1103"
+  "blake3": "cf31e1407647823364386066a788e970d1f8a6648e9c8896618fce2c6f888537",
+  "sig": "eebe31d247d7a197f124d3214d8fa727ac6b7227aa0410100dac68639b57ba23748dbf98a06c904f1f101c78f71e0c7b0172263ab82b6804a154ea033187040a"
 }
